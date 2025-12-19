@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fifa Beacon Tournament – Battle for Biryani</title>
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(to bottom, #0b0b0b, #1a001f);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 25px 15px;
+    background: black;
+    border-bottom: 2px solid #ff0055;
+}
+
+header h1 {
+    font-size: clamp(28px, 6vw, 48px);
+    color: #ff0055;
+    margin: 0;
+}
+
+header p {
+    margin-top: 8px;
+    color: #ccc;
+}
+
+/* IMAGE ROW (Biryani + FIFA Cup) */
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.image-row img {
+    width: 40%;
+    max-width: 180px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #ff0055;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 450px; /* perfect for mobile */
+    margin: 20px auto;
+    padding: 10px;
+}
+
+/* PLAYER CARDS */
+.player {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: rgba(255,0,85,0.08);
+    border-left: 5px solid #ff0055;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.player:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(255,0,85,0.6);
+}
+
+/* PLAYER IMAGE PERFECT CIRCLE */
+.player img {
+    width: 70px;        
+    height: 70px;       
+    border-radius: 50%;
+    object-fit: cover;  
+    border: 2px solid #ff0055;
+    flex-shrink: 0;
+}
+
+/* VIDEO */
+.video-container {
+    text-align: center;
+    margin: 25px 10px;
+}
+
+.video-container video {
+    width: 100%;
+    border-radius: 12px;
+    border: 3px solid #ff0055;
+}
+
+/* SCHEDULE */
+.schedule {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 10px;
+}
+
+.schedule h2 {
+    text-align: center;
+    color: #ff0055;
+    margin-bottom: 20px;
+}
+
+.day {
+    background: rgba(255,0,85,0.08);
+    border-left: 5px solid #ff0055;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+}
+
+.day h3 {
+    margin: 0 0 8px;
+    color: #ffccdd;
+    font-size: clamp(16px, 4vw, 20px);
+}
+
+.match {
+    margin-left: 10px;
+    color: #ddd;
+    line-height: 1.5;
+    font-size: clamp(14px, 3.5vw, 16px);
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    color: #777;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚽ FIFA BEACON TOURNAMENT</h1>
+<p>Battle for Biryani 🍛</p>
+
+<div class="image-row">
+<img src="images/biryani.jpg" alt="Biryani">
+<img src="images/fifacup.jpg" alt="FIFA Cup">
+</div>
+</header>
+
+<!-- PLAYER LIST -->
+<div class="container">
+<div class="player"><img src="images/umair.jpg" alt="Umair"><div><strong>Umair</strong> – Founder & contender</div></div>
+<div class="player"><img src="images/faizan.jpg" alt="Faizan"><div><strong>Faizan</strong> – Tactical mastermind</div></div>
+<div class="player"><img src="images/qusai.jpg" alt="Qusai"><div><strong>Qusai</strong> – Aggressive attacker</div></div>
+<div class="player"><img src="images/ahmed.jpg" alt="Ahmed"><div><strong>Ahmed</strong> – Defensive wall</div></div>
+<div class="player"><img src="images/adarsh.jpg" alt="Adarsh"><div><strong>Adarsh</strong> – Creative playmaker</div></div>
+<div class="player"><img src="images/talha.jpg" alt="Talha"><div><strong>Talha</strong> – Counter-attack specialist</div></div>
+<div class="player"><img src="images/basit.jpg" alt="Basit"><div><strong>Basit</strong> – Calm & clutch</div></div>
+<div class="player"><img src="images/omais.jpg" alt="Omais"><div><strong>Omais</strong> – Power striker</div></div>
+</div>
+
+<!-- VIDEO -->
+<div class="video-container">
+<video controls>
+<source src="videos/fifabeacon.mp4" type="video/mp4">
+</video>
+</div>
+
+<!-- MATCH SCHEDULE -->
+<div class="schedule">
+<h2>📅 Match Schedule</h2>
+
+<div class="day"><h3>Mon 22 Dec</h3>
+<div class="match">Umair vs Qusai</div>
+<div class="match">Adarsh vs Faizan</div>
+<div class="match">Ahmed vs Basit</div>
+<div class="match">Omais vs Talha</div>
+</div>
+
+<div class="day"><h3>Tue 23 Dec</h3>
+<div class="match">Umair vs Omais</div>
+<div class="match">Qusai vs Talha</div>
+<div class="match">Basit vs Faizan</div>
+<div class="match">Ahmed vs Adarsh</div>
+</div>
+
+<div class="day"><h3>Wed 24 Dec</h3>
+<div class="match">Umair vs Talha</div>
+<div class="match">Omais vs Faizan</div>
+<div class="match">Qusai vs Ahmed</div>
+<div class="match">Basit vs Adarsh</div>
+</div>
+
+<div class="day"><h3>Thu 25 Dec</h3>
+<div class="match">Umair vs Faizan</div>
+<div class="match">Talha vs Ahmed</div>
+<div class="match">Omais vs Adarsh</div>
+<div class="match">Qusai vs Basit</div>
+</div>
+
+<div class="day"><h3>Fri 26 Dec</h3>
+<div class="match">Umair vs Ahmed</div>
+<div class="match">Faizan vs Talha</div>
+<div class="match">Basit vs Omais</div>
+<div class="match">Qusai vs Adarsh</div>
+</div>
+
+<div class="day"><h3>Sat 27 Dec</h3>
+<div class="match">Umair vs Basit</div>
+<div class="match">Ahmed vs Faizan</div>
+<div class="match">Talha vs Adarsh</div>
+<div class="match">Qusai vs Omais</div>
+</div>
+
+<div class="day"><h3>Sun 28 Dec</h3>
+<div class="match">Umair vs Adarsh</div>
+<div class="match">Basit vs Talha</div>
+<div class="match">Faizan vs Qusai</div>
+<div class="match">Ahmed vs Omais</div>
+</div>
+
+<div class="day"><h3>Mon 29 Dec – SEMI FINALS</h3>
+<div class="match">Semi Final 1 – Top 1 vs Top 4</div>
+<div class="match">Semi Final 2 – Top 2 vs Top 3</div>
+</div>
+
+<div class="day"><h3>Tue 30 Dec – FINAL</h3>
+<div class="match">🏆 FINAL MATCH</div>
+</div>
+
+</div>
+
+<footer>© Fifa Beacon Tournament</footer>
+
+</body>
+</html>
